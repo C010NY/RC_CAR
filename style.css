@@ -1,0 +1,57 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: style-ui, -apple-system,"Noto Sans JP", sans-serif;
+    overflow: hidden;
+    touch-action: none;
+}
+.bace{
+    height: 100%;
+    width: 100%;
+    background: gray;
+    display: grid;
+    place-items: center;
+    grid-template-rows: 1fr 2fr 3fr;
+    grid-template-columns: 1fr;
+    padding: 10%;
+}
+.window{
+    grid-row: 2;
+    grid-column: 1;
+    height: 100%;
+    width: 100%;
+    background: black;
+}
+.controller{
+    grid-row: 3;
+    grid-column: 1;
+    height: 100%;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    grid-template-rows: 2fr 1fr 2fr;
+    grid-template-columns: 2fr 1fr 2fr;
+}
+.button{
+    height: 100%;
+    width: 100%;
+    background: white;
+}
+.button.front{
+    grid-row: 1;
+    grid-column: 2;
+}
+.button.back{
+    grid-row: 3;
+    grid-column: 2;
+}
+.button.right{
+    grid-row: 2;
+    grid-column: 3;
+}
+.button.left{
+    grid-row: 2;
+    grid-column: 1;
+}
